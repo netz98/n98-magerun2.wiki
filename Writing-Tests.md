@@ -32,33 +32,33 @@ To prevent naming conflicts you should place test class in same namespace as the
 Example:
 
 ```php    
-    <?php
+<?php
 
-    namespace N98\Magento\Command\Cache;
+namespace N98\Magento\Command\Cache;
 
-    use Symfony\Component\Console\Tester\CommandTester;
-    use N98\Magento\Command\PHPUnit\TestCase;
+use Symfony\Component\Console\Tester\CommandTester;
+use N98\Magento\Command\PHPUnit\TestCase;
 
-    class ListCommandTest extends TestCase
+class ListCommandTest extends TestCase
+{
+    public function testExecute()
     {
-        public function testExecute()
-        {
-            $application = $this->getApplication();
-            $application->add(new ListCommand());
-            $command = $this->getApplication()->find('cache:list');
+        $application = $this->getApplication();
+        $application->add(new ListCommand());
+        $command = $this->getApplication()->find('cache:list');
 
-            $commandTester = new CommandTester($command);
-            $commandTester->execute(
-               array(
-                  'command' => $command->getName()
-                  /* add options and arguments here    */
-                  /* 'my-argument' => 'argument-value' */
-                  /* '--my-option' => 'option-value'   */
-               )
-            );
+        $commandTester = new CommandTester($command);
+        $commandTester->execute(
+           array(
+              'command' => $command->getName()
+              /* add options and arguments here    */
+              /* 'my-argument' => 'argument-value' */
+              /* '--my-option' => 'option-value'   */
+           )
+        );
 
-            $this->assertRegExp('/config/', $commandTester->getDisplay());
-            $this->assertRegExp('/collections/', $commandTester->getDisplay());
-        }
+        $this->assertRegExp('/config/', $commandTester->getDisplay());
+        $this->assertRegExp('/collections/', $commandTester->getDisplay());
     }
+}
 ```
