@@ -7,7 +7,7 @@ which can be used to run tests.
 
 i.e.
 
-   export N98_MAGERUN2_TEST_MAGENTO_ROOT=/home/myinstallation
+    export N98_MAGERUN2_TEST_MAGENTO_ROOT=/home/myinstallation
 
 **Don't use a production environment!**
 
@@ -17,12 +17,12 @@ You need PHPUnit to run the tests.
 If you don't have PHPUnit installed on your system you can use the following command to install all test tools
 at once.
 
-   composer.phar --dev install
+    composer.phar --dev install
 
 Run PHPUnit in n98-magerun root folder.
 If you have installed with composer you can run::
 
-   vendor/bin/phpunit
+    vendor/bin/phpunit
 
 ## Example Test
 
