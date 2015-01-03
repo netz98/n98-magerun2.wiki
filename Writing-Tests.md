@@ -2,12 +2,12 @@ We deliver a test framework for n98-magerun commands.
 
 ## Configuration
 
-Set the environment variable `N98_MAGERUN_TEST_MAGENTO_ROOT` with a path to a magento installation
+Set the environment variable `N98_MAGERUN2_TEST_MAGENTO_ROOT` with a path to a magento installation
 which can be used to run tests.
 
 i.e.
 
-   export N98_MAGERUN_TEST_MAGENTO_ROOT=/home/myinstallation
+   export N98_MAGERUN2_TEST_MAGENTO_ROOT=/home/myinstallation
 
 **Don't use a production environment!**
 
