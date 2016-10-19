@@ -5,5 +5,6 @@ For Developers:
 - [[Contribution Process]]
 - [[Writing-Tests (Magerun Core)]]
 - [[Writing-Tests (Own Modules)]]
+- [[Add custom commands]]
 - [[Modules]]
 - [[Best Practices]]
