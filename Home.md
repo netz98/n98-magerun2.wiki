@@ -5,4 +5,5 @@ For Developers:
 - [[Contribution Process]]
 - [[Writing-Tests (Magerun Core)]]
 - [[Writing-Tests (Own Modules)]]
+- [[Modules]]
 - [[Best Practices]]
