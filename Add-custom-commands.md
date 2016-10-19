@@ -1,3 +1,5 @@
+# Add custom commands
+
 You can assign your own symfony2 commands to `n98-magerun2`.
 
 1. Add the folder which contains your custom commands to the autoloader.
@@ -13,108 +15,98 @@ See [[Modules]].
 Config
 ------
 
-.. code-block:: yaml
+```yaml
+autoloaders:
+  # Namespace => path to your libs
+  MyCommandNamespace: /home/myuser/lib
 
-  autoloaders:
-    # Namespace => path to your libs
-    MyCommandNamespace: /home/myuser/lib
+  # or in project based config i.e.: 
+  # MyCommandNamespace: %root%/lib
 
-    # or in project based config i.e.: 
-    # MyCommandNamespace: %root%/lib
+commands:  
+  customCommands:
+    - MyCommandNamespace\FooCommand
 
-  commands:  
-    customCommands:
-      - MyCommandNamespace\FooCommand
+  # optional command config
+  MyCommandNamespace\FooCommand:
+    bar: zoz
+```
 
-    # optional command config
-    MyCommandNamespace\FooCommand:
-      bar: zoz
+## Example Command
 
+```php
+<?php
 
-Example Command
----------------
+namespace MyCommandNamespace;
 
-.. code-block:: php
+use N98\Magento\Command\AbstractMagentoCommand;
+use Symfony\Component\Console\Input\InputInterface;
+use Symfony\Component\Console\Output\OutputInterface;
 
-  <?php
+class FooCommand extends AbstractMagentoCommand
+{
+    protected function configure()
+    {
+        $this
+            ->setName('foo')            
+            ->setDescription('Foo test command')
+        ;
+    }
 
-  namespace MyCommandNamespace;
-
-  use N98\Magento\Command\AbstractMagentoCommand;
-  use Symfony\Component\Console\Input\InputInterface;
-  use Symfony\Component\Console\Output\OutputInterface;
-
-  class FooCommand extends AbstractMagentoCommand
-  {
-      protected function configure()
-      {
-	$this
-	    ->setName('foo')            
-	    ->setDescription('Foo test command')
-	;
-      }
-
-     /**
-      * @param \Symfony\Component\Console\Input\InputInterface $input
-      * @param \Symfony\Component\Console\Output\OutputInterface $output
-      * @return int|void
-      */
-      protected function execute(InputInterface $input, OutputInterface $output)
-      {
+    /**
+     * @param \Symfony\Component\Console\Input\InputInterface $input
+     * @param \Symfony\Component\Console\Output\OutputInterface $output
+     * @return int|void
+     */
+    protected function execute(InputInterface $input, OutputInterface $output)
+    {
         $this->detectMagento($output);
         if ($this->initMagento()) {
-	   var_dump($this->getCommandConfig());
-	   $output->writeln(__DIR__ . ' -> ' . __CLASS__);
+            var_dump($this->getCommandConfig());
+            $output->writeln(__DIR__ . ' -> ' . __CLASS__);
         }
-      }
+    }
+}
+```
 
-  }
+## Run an existing command in a command
 
+```php
+<?php
 
-Run an existing command in a command
-------------------------------------
+$input = new StringInput('cache:flush');
 
-.. code-block:: php
+// ensure that n98-magerun2 doesn't stop after first command
+$this->getApplication()->setAutoExit(false);
 
-   <?php
- 
-   $input = new StringInput('cache:flush');
- 
-   // ensure that n98-magerun2 doesn't stop after first command
-   $this->getApplication()->setAutoExit(false);
- 
-   // without output
-   $this->getApplication()->run($input, new NullOutput());
- 
-   // with output
-   $this->getApplication()->run($input, $output);
- 
-   // reactivate auto-exit
-   $this->getApplication()->setAutoExit(true);
+// without output
+$this->getApplication()->run($input, new NullOutput());
 
-Get Magento Root-Folder
------------------------
+// with output
+$this->getApplication()->run($input, $output);
 
-.. code-block:: php
+// reactivate auto-exit
+$this->getApplication()->setAutoExit(true);
+```
 
-   <?php
- 
-   $rootFolder = $this->getApplication()->getMagentoRootFolder();
+## Get Magento Root-Folder
 
+```php
+$rootFolder = $this->getApplication()->getMagentoRootFolder();
+```
 
-Enterprise Edition Only Commands
---------------------------------
+## Enterprise Edition Only Commands
 
 Add isEnable method to your command.
 
-.. code-block:: php
+```php
+<?php
 
-    <?php
-
-    /**
-     * @return bool
-     */
-    public function isEnabled()
-    {
-        return $this->getApplication()->isMagentoEnterprise();
-    }
+/**
+ * @return bool
+ */
+public function isEnabled()
+{
+    return $this->getApplication()->isMagentoEnterprise();
+}
+```
