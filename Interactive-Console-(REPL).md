@@ -1,5 +1,3 @@
-# Interactive Console (REPL)
-
 We offer an interactive console based on [Psy Shell](http://psysh.org/).
 The interactive console is a REPL (Read-Eval-Print-Loop).
 
