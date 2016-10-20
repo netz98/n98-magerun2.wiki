@@ -18,7 +18,7 @@ time();
 We also bootstrap your current Magento store and register the Magento "Object Manager" inside the console.
 The "Object Manager" can be accessed by a registered variable `$di`.
 
-```
+```php
 $page = $di->get('Magento\Cms\Api\PageRepositoryInterface');
 ```
 
