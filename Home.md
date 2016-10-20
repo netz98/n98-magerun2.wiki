@@ -8,3 +8,4 @@ For Developers:
 - [[Add custom commands]]
 - [[Modules]]
 - [[Best Practices]]
+- [[Interactive Console (REPL)]]
