@@ -1,5 +1,3 @@
-# Add custom commands
-
 You can assign your own symfony2 commands to `n98-magerun2`.
 
 1. Add the folder which contains your custom commands to the autoloader.
