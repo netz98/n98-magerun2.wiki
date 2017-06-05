@@ -11,7 +11,7 @@ PHPUnit can be started with:
 ## Pre-Commit Hooks
 
 Please install the pre-commit framework on your local machine.
-Look at http://pre-commit.com/ to get installation instructions.
+Have a kook at http://pre-commit.com/ to get installation instructions.
 
 After pre-commit is available on your machine please run this command in the 
 root of your n98-magerun2 working copy.
