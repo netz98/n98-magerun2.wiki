@@ -86,7 +86,7 @@ These folders do not always exist and may need to be created. It is also wise to
 
 Add this method to your command:
 
-i.e. 1.0.9
+i.e. 2.0.9
 
 ``` php
 <?php
@@ -98,6 +98,6 @@ i.e. 1.0.9
  */
 public function isEnabled()
 {
-    return version_compare($this->getApplication()->getVersion(), '1.0.9', '>=');
+    return version_compare($this->getApplication()->getVersion(), '2.0.9', '>=');
 }    
 ```
