@@ -1,6 +1,4 @@
-======
-Config
-======
+# Config
 
 n98-magerun2 can be extended and changed by configurations.
 You can add your own commands (see [[Add-custom-commands]]). It's possible to overwrite the build-in config delived by magerun. See config.yml file https://github.com/netz98/n98-magerun2/blob/master/config.yaml
@@ -14,7 +12,7 @@ Configs can be loaded on different levels:
 
 All configs will be merged in the following order: `buildin -> system -> user -> project`
 
-# Config Example
+## Config Example
 
 
 ```yaml
