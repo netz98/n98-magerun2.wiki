@@ -16,20 +16,20 @@ All configs will be merged in the following order: `buildin -> system -> user ->
 
 
 ```yaml
-   autoloaders:
-     # Namespace => path to your libs
-     VendorPrefix: /path/to/VendorPrefix/src
-     AnotherPrefix: /path/to/another-prefix
+autoloaders:
+ # Namespace => path to your libs
+ VendorPrefix: /path/to/VendorPrefix/src
+ AnotherPrefix: /path/to/another-prefix
 
-   commands:
-      customCommands:
-        - VendorPrefix\Magento\Command\MyCommand
-        - AnotherPrefix\FooCommand
-        - AnotherPrefix\BarCommand
-      aliases:
-        - "ccc": "cache:clean config"
-        - "customer:create:cmuench": "customer:create c.muench@netz98.de test123456 Christian Münch"
-
+commands:
+  customCommands:
+    - VendorPrefix\Magento\Command\MyCommand
+    - AnotherPrefix\FooCommand
+    - AnotherPrefix\BarCommand
+  aliases:
+    - "ccc": "cache:clean config"
+    - "customer:create:cmuench": "customer:create c.muench@netz98.de test123456 Christian Münch"
+```
 ## System Wide Config
 
 A system wide configuration can be placed in **/etc/n98-magerun2.yaml**
