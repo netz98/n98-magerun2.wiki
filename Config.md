@@ -17,9 +17,9 @@ All configs will be merged in the following order: `buildin -> system -> user ->
 
 ```yaml
 autoloaders:
- # Namespace => path to your libs
- VendorPrefix: /path/to/VendorPrefix/src
- AnotherPrefix: /path/to/another-prefix
+  # Namespace => path to your libs
+  VendorPrefix: /path/to/VendorPrefix/src
+  AnotherPrefix: /path/to/another-prefix
 
 commands:
   customCommands:
