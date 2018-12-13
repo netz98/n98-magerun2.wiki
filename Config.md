@@ -46,3 +46,19 @@ Place your config in your home directory **~/.n98-magerun2.yaml**
 
 You can load a config in your Magento project.
 Create your config here: **app/etc/n98-magerun2.yaml**
+
+## Alternative Project Config
+
+You can now place an alternative project config file in the project root folder. This was an often requested feature for n98-magerun. We will have this features also in the next n98-magerun1 version.
+
+It’s now possible to place a new config file .n98-magerun2.yaml in the project root. Please note that project root can be different to your Magento root.
+The .n98-magerun2.yaml file will only be loaded if “stop file” .n98-magerun2 (the file with relative path to the Magento root folder) was found.
+
+Example:
+
+```
+.                        &lt;-- Project root folder
+├── .n98-magerun2        &lt;-- "Stop file"
+├── .n98-magerun2.yaml   &lt;-- Alternative project config
+└── www                  &lt;-- Magento root folder
+```
