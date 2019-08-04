@@ -5,7 +5,7 @@ Helpers
 The Symfony Framework offers a Helper System.
 http://symfony.com/doc/current/components/console/introduction.html#console-helpers
 
-n98-magerun comes with a list of special helpers for the command line.
+n98-magerun2 comes with a list of special helpers for the command line.
 
 ---------------
 Database Helper
