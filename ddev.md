@@ -32,6 +32,8 @@ if [ ! -f "/usr/local/bin/n98-magerun2.phar" ]; then
 fi
 ```
 
+Run `ddev start`.
+
 ## Usage
 
 ```
