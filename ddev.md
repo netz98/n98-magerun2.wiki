@@ -34,7 +34,7 @@ fi
 
 Run `ddev start`.
 
-## Usage
+### Usage
 
 ```
 ddev exec mr2
@@ -70,4 +70,10 @@ if [ ! -f "/usr/local/bin/n98-magerun2.phar" ]; then
 fi
 
 n98-magerun2.phar --root-dir=/var/www/html $@
+```
+
+### Usage
+
+```
+ddev magerun
 ```
