@@ -21,4 +21,6 @@ For Admins:
 
 ## Magerun 1
 
+You are working on M1?
+
 - [Wiki](https://github.com/netz98/n98-magerun2/wiki/)
