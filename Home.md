@@ -18,3 +18,7 @@ For Developers:
 For Admins:
 
 - [[Magento Cloud]]
+
+## Magerun 1
+
+- [Wiki](https://github.com/netz98/n98-magerun2/wiki/)
