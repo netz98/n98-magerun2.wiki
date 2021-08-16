@@ -23,4 +23,4 @@ For Admins:
 
 You are working on M1?
 
-- [Wiki](https://github.com/netz98/n98-magerun2/wiki/)
+- [Wiki](https://github.com/netz98/n98-magerun/wiki/)
