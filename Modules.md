@@ -26,9 +26,8 @@ commands:
 └── test-module
     ├── n98-magerun2.yaml
     └── src
-        └── MyNamespace
-            ├── BarCommand.php
-            └── FooCommand.php
+          ├── BarCommand.php
+          └── FooCommand.php
 
 ```
 
