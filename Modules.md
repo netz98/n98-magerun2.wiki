@@ -10,8 +10,8 @@ See [[Add-custom-commands]].
 Example n98-magerun2.yaml:
 
 ``` yaml
-autoloaders:
-  MyNamespace: %module%/src
+autoloaders_psr4:
+  MyNamespace\: %module%/src
 
 commands:
   customCommands:
