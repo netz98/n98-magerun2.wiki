@@ -1,6 +1,12 @@
 We offer an interactive console based on [Psy Shell](http://psysh.org/).
 The interactive console is a REPL (Read-Eval-Print-Loop).
 
+Start interactive console by:
+
+```sh
+n98-magerun2.phar dev:console
+```
+
 It's possible to enter PHP code inside the console which should be parsed and executed.
 
 Example code:
