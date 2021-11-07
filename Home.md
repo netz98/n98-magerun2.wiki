@@ -19,6 +19,10 @@ For Admins:
 
 - [[Magento Cloud]]
 
+Ressources:
+
+- [[3rd party n98-magerun2 modules]]
+
 ## Magerun 1
 
 You are working on M1?
