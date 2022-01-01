@@ -4,13 +4,14 @@ We provide a [ddev](https://ddev.com) setup for developers which helps you to:
 - Install Magento test environments for Magento 2.3 and Magento 2.4
 - Commmands to run qa checka and PHPUnit tests
 
-If you have ddev installed on your machine then clone the forked repository and run:
+To start the environment, follow this steps:
 
-```sh
-ddev start
-```
-
-The ddev setup should install all Composer dependencies and setup test Magento instances.
+1. Register two environment variables in ddev holding the Magento repository credentials. The variables are used to download Magento 2 source code.  
+`ddev config global --web-environment="MAGENTO_REPO_USERNAME=<add-your-key-here>,MAGENTO_REPO_PASSWORD=<add-your-secret-here>"`
+  More details: https://ddev.readthedocs.io/en/stable/users/extend/customization-extendibility/#providing-custom-environment-variables-to-a-container  
+Please note that the command will override all already existing global ddev variables. If you already have variables then open the global 
+ddev config file manually. It is here: `~/.ddev/global_config.yaml`.
+2. `ddev start` The ddev setup should install all Composer dependencies and setup test Magento instances.
 
 ## Tests
 
