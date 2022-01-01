@@ -10,10 +10,13 @@ For Developers:
 - [[Contribution Process]]
 - [[Modules]]
 - [[Interactive Console (REPL)]]
-- [[Writing-Tests (Magerun Core)]]
 - [[Writing-Tests (Own Modules)]]
-- [[Quality Assurance]]
 - [[ddev]]
+
+For n98-magerun Contribtors:
+- [[Quality Assurance]]
+- [[Writing-Tests (Magerun Core)]]
+- [[Development Setup]]
 
 For Admins:
 
