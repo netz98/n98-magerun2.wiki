@@ -12,18 +12,17 @@ See [[Modules]].
 
 Config
 ------
-
 ```yaml
 autoloaders_psr4:
   MyCommandNamespace\: /home/myuser/lib
+
+  # or in project based config i.e.: 
+  # MyCommandNamespace\: %root%/lib
 
 # old deprecated psr-0
 autoloaders:
   # Namespace => path to your libs
   MyCommandNamespace: /home/myuser/lib
-
-  # or in project based config i.e.: 
-  # MyCommandNamespace: %root%/lib
 
 commands:  
   customCommands:
