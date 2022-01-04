@@ -14,6 +14,10 @@ Config
 ------
 
 ```yaml
+autoloaders_psr4:
+  MyCommandNamespace\: /home/myuser/lib
+
+# old deprecated psr-0
 autoloaders:
   # Namespace => path to your libs
   MyCommandNamespace: /home/myuser/lib
