@@ -25,6 +25,7 @@ For Admins:
 Ressources:
 
 - [[3rd party n98-magerun2 modules]]
+- [[3rd party OS package manager]]
 
 ## Magerun 1
 
