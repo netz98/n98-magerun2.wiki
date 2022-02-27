@@ -6,6 +6,10 @@ It's highly recommended to secure/stabalize code by unit tests.
 The test framework is available on github (https://github.com/netz98/n98-magerun2-test-framework) and
 contains base test cases for PHPUnit.
 
+## Example Module
+
+We offer an example module: https://github.com/netz98/n98-magerun2-example-module
+
 ## Prerequisite
 
 The test runner requires a vanilla Magento 2 installation.
@@ -125,24 +129,19 @@ Example module structure:
 
 ```xml
 <?xml version="1.0" encoding="UTF-8"?>
-<phpunit convertErrorsToExceptions="true"
-         convertNoticesToExceptions="true"
-         convertWarningsToExceptions="true"
-         processIsolation="false"
-         stopOnFailure="false"
-         syntaxCheck="false"
-         bootstrap="vendor/autoload.php">
-    <testsuites>
-        <testsuite name="n98-magerun2 Acme Commands">
-            <directory suffix="Test.php">tests</directory>
-        </testsuite>
-    </testsuites>
-
-    <filter>
-        <whitelist addUncoveredFilesFromWhitelist="true">
-            <directory>src</directory>
-        </whitelist>
-    </filter>
+<phpunit xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         bootstrap="vendor/autoload.php"
+         xsi:noNamespaceSchemaLocation="https://schema.phpunit.de/9.3/phpunit.xsd">
+  <coverage includeUncoveredFiles="true">
+    <include>
+      <directory>src</directory>
+    </include>
+  </coverage>
+  <testsuites>
+    <testsuite name="n98-magerun2 Project Transfer Tools Commands">
+      <directory>tests</directory>
+    </testsuite>
+  </testsuites>
 </phpunit>
 ```
 
@@ -170,4 +169,4 @@ Example module structure:
     }
   }
 }
-``
+```
