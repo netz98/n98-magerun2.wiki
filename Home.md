@@ -26,7 +26,7 @@ Ressources:
 
 - [[3rd party n98-magerun2 modules]]
 - [[3rd party OS package manager]]
-. [[3rd party projects using n98-magerun2]]
+- [[3rd party projects using n98-magerun2]]
 
 ## Magerun 1
 
