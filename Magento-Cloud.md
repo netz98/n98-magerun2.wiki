@@ -23,3 +23,6 @@ After a successful deployment the tool can be used in a SSH session by typing ``
 The `magento-cloud` tool can also be used.
 
 ``magento-cloud ssh -e master bin/n98-magerun2``
+
+Cloud systems are read-only file systems, for creation of stripped database dumps you can ssh to the system 
+``magento-cloud ssh`` there you can create the dump using ``bin/n98-magerun2 db:dump --strip="@development" -cgz -tsuffix ./var/name_for_dump_file.sql``.
