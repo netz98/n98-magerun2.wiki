@@ -44,7 +44,7 @@ Please note that the Magento installation need to be compatible with your ddev P
 
 ## Manually Installation of Magento Versions
 
-We offer the command `install-magento-ce` which allows you to manually install any Magento version you like to test.
+We offer the command `install-magento-ce` (and `install-magento-ce-git` which allows to install from Github Repo) which allows you to manually install any Magento version you like to test.
 If you try to install very old Magento version, please change the PHP version with `ddev config --php-version=<version>` before you install.
 
 The command has two parameters:
