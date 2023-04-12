@@ -55,3 +55,14 @@ Examples:
 
 - `ddev install-magento-ce 2.4.5-p2 yes`
 - `ddev install-magento-ce 2.3.7-p2 no` (requires old PHP version 7.4)
+
+## Run Commands against Test-Installation
+
+You can easily run any Magerun command you are developing.
+Login to your container with `ddev ssh`.
+
+The run `bin/n98-magerun2` with `--root-dir` option and define the command.
+
+Example:
+
+`bin/n98-magerun2 --root-dir=/opt/magento-test-environments/magento_2_4_6 sys:info`
