@@ -34,3 +34,24 @@ ddev unit-test-24
 ```sh
 ddev unit-test-23
 ```
+
+# Install Test Environments
+If you start with `ddev start` then we try to install a test environment inside the container.
+The version if this default installation is defined as variable `MAGERUN_SETUP_TEST_DEFAULT_MAGENTO_VERSION` in the `.ddev/config.yaml` file.
+
+The test installations are installed in the directory `/opt/magento-test-environments/magento_<version>`.
+Please note that the Magento installation need to be compatible with your ddev PHP settings.
+
+## Manually Installation of Magento Versions
+
+We offer the command `install-magento-ce` which allows you to manually install any Magento version you like to test.
+If you try to install very old Magento version, please change the PHP version with `ddev config --php-version=<version>` before you install.
+
+The command has two parameters:
+
+`ddev install-magento-ce <version> <use_elasticsearch yes|no>`
+
+Examples:
+
+- `ddev install-magento-ce 2.4.5-p2 yes`
+- `ddev install-magento-ce 2.3.7-p2 no` (requires old PHP version 7.4)
