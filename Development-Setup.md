@@ -53,8 +53,20 @@ The command has two parameters:
 
 Examples:
 
+- `ddev install-magento-ce 2.4.6 yes`
 - `ddev install-magento-ce 2.4.5-p2 yes`
-- `ddev install-magento-ce 2.3.7-p2 no` (requires old PHP version 7.4)
+
+### Install outdated Magento Versions
+
+Example with custom PHP version only for installation:
+
+```bash
+ddev ssh
+composer self-update --1
+PHP_BIN=php7.4 install-magento-ce 2.3.7 no
+composer self-update 2.2.17
+php7.4 bin/n98-magerun2 --root-dir=/opt/magento-test-environments/magento_2_3_7 sys:info
+```
 
 ## Run Commands against Test-Installation
 
