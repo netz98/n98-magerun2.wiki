@@ -1,6 +1,7 @@
 Welcome to the n98-magerun2 wiki!
 
 - [[Config]]
+- [[Command Aliases]]
 - [[Magento Root Detection]]
 - [[Troubleshooting]]
 
