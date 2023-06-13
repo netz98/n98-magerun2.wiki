@@ -4,7 +4,7 @@ The command alias feature was added with n98-magerun version 1.46.0
 
 ## Add a new alias
 
-Register new alias in your configuration (see [Config](Config)).
+Register new alias in your configuration file (see [Config](Config)).
 
 Example:
 
