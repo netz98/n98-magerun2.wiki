@@ -59,4 +59,4 @@ commands:
         tables: "@development @n98"
 ```
 
-Verify with `db:dump --help` if your new groups is registered.
+Verify with `db:dump --help` if your new groups are registered.
