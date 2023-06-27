@@ -23,6 +23,7 @@ For n98-magerun Contribtors:
 For Admins:
 
 - [[Magento Cloud]]
+- [[Database Dumps]]
 
 Ressources:
 
