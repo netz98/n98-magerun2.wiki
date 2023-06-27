@@ -1,7 +1,7 @@
 # Stripped Database Dump
 
 Dumps your database and excludes some tables. This is useful i.e. for development (reduce size of the dump) or can help to provide
-[GDPR compatible](https://inchoo.net/magento-2/gdpr-compliant-magento-2-database-dump/) dumps.
+[GDPR compatible](https://inchoo.net/magento-2/gdpr-compliant-magento-2-database-dump/) dumps without customer data.
 
 Separate each table to strip by a space. 
 You can use wildcards like `*` and `?` in the table names to strip multiple tables. 
