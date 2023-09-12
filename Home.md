@@ -5,6 +5,10 @@ Welcome to the n98-magerun2 wiki!
 - [[Magento Root Detection]]
 - [[Troubleshooting]]
 
+Fundamental Concepts:
+
+- [[Proxy Command for bin/magento calls]]
+
 For Developers:
 
 - [[Add custom commands]]
