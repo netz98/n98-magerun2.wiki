@@ -78,3 +78,13 @@ The run `bin/n98-magerun2` with `--root-dir` option and define the command.
 Example:
 
 `bin/n98-magerun2 --root-dir=/opt/magento-test-environments/magento_2_4_6 sys:info`
+
+## Get Magento Source for Code Completion
+
+We offer a ddev command to copy the required Magento source code of the Test-Installation to your project root.
+
+Run `ddev get-magento-source` command to start the copy process.
+The command will then start a `setup:di:compile` to generate all required files.
+After the compilation all required files are compiled to a phar file which then gets extracted to your project root directory.
+In your project should then be the directory `magento-src` which is ignore in the .gitignore file.
+IDEs like PhpStorm should then rebuild the index and provide the right code completion.
