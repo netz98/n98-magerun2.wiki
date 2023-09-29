@@ -170,3 +170,14 @@ Example module structure:
   }
 }
 ```
+
+To add a n98-magerun2 module via composer in a single project we need to add a post-install-command in the composer.json of the main project.
+
+Add this to your project composer.json:
+```
+"post-install-cmd": [
+    "mkdir -p lib/n98-magerun2/modules && ln -rsfT vendor/acme/example lib/n98-magerun2/modules/example"
+]
+```
+
+Modify the path so that it matches your modules name.
