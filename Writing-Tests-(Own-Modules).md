@@ -145,6 +145,25 @@ Example module structure:
 </phpunit>
 ```
 
+## Where to place a module?
+
+Currently there are three basedirs available to place custom modules.
+
+- A global folder for the system: `/usr/local/share/n98-magerun2/modules`
+- A folder inside the user’s home dir. `~/.n98-magerun2/modules`
+- A folder inside the Magento installation `MAGENTO_ROOT/lib/n98-magerun2/modules`
+
+Every config in a module will then be merged together.
+The order of config merging process of the complete n98-magerun tool is now the following:
+
+- [DIST] config.yaml inside the phar file
+- [Module-Level] found module config as described above
+- [System-Level] config in /etc/n98-magerun2.yaml
+- [User-Level] ~/n98-magerun2.yaml
+- [Project-Level] MAGENTO_ROOT/app/etc/n98-magerun2.yaml
+
+## Composer Installation in a project
+
 ### composer.json
 
 ```json
