@@ -138,7 +138,7 @@ Example module structure:
     </include>
   </coverage>
   <testsuites>
-    <testsuite name="n98-magerun2 Project Transfer Tools Commands">
+    <testsuite name="My Custom n98-magerun2 Commands">
       <directory>tests</directory>
     </testsuite>
   </testsuites>
