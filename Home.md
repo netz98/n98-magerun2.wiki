@@ -19,7 +19,7 @@ For Developers:
 - [[Writing-Tests (Own Modules)]]
 - [[ddev]]
 
-For n98-magerun Contribtors:
+For n98-magerun Contributors:
 - [[Quality Assurance]]
 - [[Writing-Tests (Magerun Core)]]
 - [[Development Setup]]
