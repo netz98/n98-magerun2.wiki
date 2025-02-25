@@ -1,4 +1,4 @@
-Enhance your Magento 2 development workflow with these n98-magerun2 plugins:
+Enhance your Magento 2 development workflow with these n98-magerun2 modules:
 
 - **bitExpert/magerun2-password-normalizer**  
   A plugin designed to normalize all customer email addresses and passwords in a Magento 2 installation. *Note: This repository has been archived and is no longer maintained.*  
