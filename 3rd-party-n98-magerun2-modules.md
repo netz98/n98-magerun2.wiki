@@ -1,5 +1,3 @@
-# n98-magerun2 Plugins
-
 Enhance your Magento 2 development workflow with these n98-magerun2 plugins:
 
 - **bitExpert/magerun2-password-normalizer**  
