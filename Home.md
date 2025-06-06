@@ -15,6 +15,7 @@ For Developers:
 - [[Best Practices]]
 - [[Contribution Process]]
 - [[Modules]]
+- [[Add custom sys:check checks]]
 - [[Interactive Console (REPL)]]
 - [[Writing-Tests (Own Modules)]]
 - [[ddev]]
