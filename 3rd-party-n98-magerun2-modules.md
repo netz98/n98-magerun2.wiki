@@ -27,3 +27,7 @@ Enhance your Magento 2 development workflow with these n98-magerun2 modules:
 - **elgentos/magerun2-addons**  
   Provides additional commands for n98-magerun2, including tools for database management and reindexing.  
   [GitHub Repository](https://github.com/elgentos/magerun2-addons)
+
+- **florinel-chis/n98-magerun2-performance-review**  
+  A comprehensive performance analysis tool for Magento 2, Mage-OS, and Adobe Commerce installations. This n98-magerun2 module performs an in-depth review of your Magento installation and provides actionable recommendations for optimization.
+  [GitHub Repository](https://github.com/florinel-chis/n98-magerun2-performance-review)
