@@ -12,14 +12,7 @@ https://netz98.github.io/n98-magerun2/
 
 For Developers:
 
-- [[Add custom commands]]
 - [[Best Practices]]
-- [[Contribution Process]]
-- [[Modules]]
-- [[Add custom sys:check checks]]
-- [[Interactive Console (REPL)]]
-- [[Writing-Tests (Own Modules)]]
-- [[ddev]]
 
 For n98-magerun Contributors:
 - [[Quality Assurance]]
