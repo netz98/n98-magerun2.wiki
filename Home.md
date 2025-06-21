@@ -1,6 +1,4 @@
-Welcome to the n98-magerun2 wiki!
-
-All Wiki Data will be moved to the official documentation:
+## **All Wiki Data will be moved to the official documentation!**
 
 https://netz98.github.io/n98-magerun2/
 
