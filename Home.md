@@ -10,10 +10,6 @@ https://netz98.github.io/n98-magerun2/
 - [[Magento Root Detection]]
 - [[Troubleshooting]]
 
-Fundamental Concepts:
-
-- [[Proxy Command for bin/magento calls]]
-
 For Developers:
 
 - [[Add custom commands]]
