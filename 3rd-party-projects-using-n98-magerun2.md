@@ -1,3 +1,1 @@
-- https://github.com/drud/ddev
-- https://github.com/montikids/magento-cli-util
-- https://warden.dev/
+Content moved to https://netz98.github.io/n98-magerun2/3rd-party/projects-using-n98-magerun2
